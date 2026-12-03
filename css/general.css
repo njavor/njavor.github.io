@@ -29,6 +29,8 @@ body{
 
     /* seasonal */
     background-image: urL(/img/pattern.png);
+    background-size: 400px;
+    background-blend-mode: overlay
 }
 
 
