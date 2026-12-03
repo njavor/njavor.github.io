@@ -26,6 +26,9 @@ body{
 
     background: var(--bgColor);
     color: var(--textColor);
+
+    /* seasonal */
+    background-image: urL(/img/pattern.png);
 }
 
 
